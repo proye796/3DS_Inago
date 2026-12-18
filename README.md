@@ -1,4 +1,4 @@
-# 이나즈마 일레븐 GO 샤인·다크 3DS 한국어 패치 v1.0.6.4
+# 이나즈마 일레븐 GO 샤인·다크 3DS 한국어 패치 v1.0.6.5
 
 배포일: 2026-12-18\
 대상: 일본판 두 판 — 샤인 CTR-P-AE4J, 다크 CTR-P-AEDJ, 모두 리비전 4231·4268
@@ -38,48 +38,60 @@
 
 ## 패치 결과
 
-위 원본 ROM을 넣고 패치 도구에서 4번을 고르면 다음 파일이 생깁니다. 다음 회 예고의 그림과 자막도 들어 있습니다.
+위 원본 ROM을 넣고 패치 도구에서 4번을 고르면 다음 파일이 생깁니다. 예고 영상과 자막도 들어 있습니다.
 
 | 판 | 리비전 | 파일 | 크기(바이트) | SHA-256 |
 |---|---|---|---|---|
-| 샤인 | 4231 | `IEGO_Shine_KR_v1.0.6.4.cci` | 1,655,706,112 | 8b21b5698725fb16d8537f2558f633d513c7b468685471e0c9fc530c6ddbfb1b |
-| 다크 | 4231 | `IEGO_Dark_KR_v1.0.6.4.cci` | 1,656,621,056 | 1616a8fcc1f16b960dd9a916880883fbed8b50036d02ca4a8acfce325404d7ae |
-| 샤인 | 4268 | `IEGO_Shine_KR_v1.0.6.4.3ds` | 1,640,804,352 | e78bdef46e2deba90b326ca3c5c8699a35e5d132d9c288f4b5451d5ef1313771 |
-| 다크 | 4268 | `IEGO_Dark_KR_v1.0.6.4.3ds` | 1,641,725,952 | b122222fcf794ea3bb3d2a51d7cf9731e3a1b86ca8faac6e501c30abdb9dce23 |
+| 샤인 | 4231 | `IEGO_Shine_KR_v1.0.6.5.cci` | 1,663,136,256 | a101e18be0feb11f4a79645a3a647d5024134da6168dfece777d4a7fb330c7e2 |
+| 다크 | 4231 | `IEGO_Dark_KR_v1.0.6.5.cci` | 1,664,051,200 | 6f6caef7835f7134751799047af5a0006aad0b77ce3beceac51e2b46dbfbcd35 |
+| 샤인 | 4268 | `IEGO_Shine_KR_v1.0.6.5.3ds` | 1,648,234,496 | eb87447bcd462c1d5d0290de68b06bc13fd219787eb18831a7e438e4e71d6ad0 |
+| 다크 | 4268 | `IEGO_Dark_KR_v1.0.6.5.3ds` | 1,649,156,096 | b6f7014d712b1004ca46af1ac50247a3f8de3cc80324c2f62a940d449b610ba7 |
 
 결과 ROM의 SHA-1은 다음과 같습니다.
 
-- `IEGO_Shine_KR_v1.0.6.4.cci`　`c8664e6ffe6c73608bb3dc5b6f0e0c11f24fc78a`
-- `IEGO_Dark_KR_v1.0.6.4.cci`　`af0e06cbb3a231001c64ba19372355930c279360`
-- `IEGO_Shine_KR_v1.0.6.4.3ds`　`f9ce83102f4b68e838b39a644d37718cedb75e83`
-- `IEGO_Dark_KR_v1.0.6.4.3ds`　`de612b7aff98790b345d72d4a819828f9a9fee84`
+- `IEGO_Shine_KR_v1.0.6.5.cci`　`1187db2584b20b7fed1d01b105a1b056bc4b88d2`
+- `IEGO_Dark_KR_v1.0.6.5.cci`　`f07bde03323c5ad80975873b20b56d386c7a6fd4`
+- `IEGO_Shine_KR_v1.0.6.5.3ds`　`cb4fbcd56ea4dd32d1538a80a71bd62a7b92a951`
+- `IEGO_Dark_KR_v1.0.6.5.3ds`　`a5662664bf3b1a08a753bea0146e141e87ae820d`
 
 원본에 들어 있는 전자설명서나 본체 업데이트가 다르면 같은 판·리비전이어도 결과 ROM 전체의 해시가 다를 수 있습니다. 모드로 적용할 때는 아래에서 게임 데이터와 코드 패치의 해시를 확인하세요. Luma3DS와 Azahar/Citra용 폴더에 들어가는 파일은 같습니다.
 
 | 판 | 리비전 | 파일 | 크기(바이트) | SHA-256 |
 |---|---|---|---|---|
-| 샤인 | 4231 | `romfs/ie4_a.fa` | 717,376,800 | 0f39aea1d8328219434ce7f0ba5c7edce5d793bb902f5bfd9f964726411b04c5 |
-| 다크 | 4231 | `romfs/ie4_a.fa` | 717,366,304 | 78133867fbc273f053425d3560d19082a233dd7eef51e9d9fb97f8451f6f5ef4 |
+| 샤인 | 4231 | `romfs/ie4_a.fa` | 717,368,160 | f5f963cbf3bba699bc3d4e67971796186da8b4bc10f978fa42b7d0f6293cc0e6 |
+| 다크 | 4231 | `romfs/ie4_a.fa` | 717,357,696 | 1166195dbe93828e50160483c2df723760006e398da942307b0accf8980b9aee |
 | 샤인·다크 공통 | 4231 | `code.ips` | 80,305 | f2847bc8d05b88e0a663a0232a92ec7ff24c99a395a4a89409c7eba159cfddcd |
-| 샤인 | 4268 | `romfs/ie4_a.fa` | 717,376,832 | a2cf034a170cd9f01ff133668fa04a87bcca96dd3abe00568ce945bbe553a9c5 |
-| 다크 | 4268 | `romfs/ie4_a.fa` | 717,366,304 | 102a3d03b6bc8f15e2a00dd69b7b53e3ba337ee69d7b830620be70f433bf272f |
+| 샤인 | 4268 | `romfs/ie4_a.fa` | 717,368,192 | 5a49156b26d4ffba950a611797688f40e7170c74dc90515180bceee36d49fb8e |
+| 다크 | 4268 | `romfs/ie4_a.fa` | 717,357,696 | 29256618b84616cb74e9094a81aebd9ba7bdc58e8a4dbaa7c71bd0a986a8054c |
 | 샤인·다크 공통 | 4268 | `code.ips` | 80,305 | 34e12a2ff1cde5c1a4b6d16e1619ff32aabd3da67b5f983cf57cbb2d7b79cdd1 |
 
 같은 리비전의 샤인·다크는 같은 `code.ips`를 씁니다. 4231과 4268은 타이틀 ID가 같아도 실행 코드가 다릅니다. 게임을 실행할 원본으로 모드를 만들어 주세요.
 
-다음 회 예고의 그림과 자막은 모두 `ie4_a.fa`에 들어 있습니다. v1.0.5.2까지 있던 `romfs/movie/`의 예고 영상 11개는 없습니다.
+모드에는 다음 회 예고 영상 11편도 들어갑니다. 샤인·다크와 두 리비전 모두 같은 파일을 씁니다. 위 화면의 그림은 영상 파일에, 아래 화면의 검은 배경과 자막·표시 시각은 `ie4_a.fa`에 들어 있습니다. 다음 회 예고에서만 아래 화면에 검은 배경을 쓰도록 실행 코드를 고쳤습니다.
+
+| 재생 내용 | 파일 | 크기(바이트) | SHA-256 |
+|---|---|---|---|
+| 2장 예고 | `romfs/movie/kpr02.moflex` | 704,512 | e8c5aeb328a75460ac95f0ce99354ae04d092faf249af7b4e608a3dcec117e32 |
+| 3장 예고 | `romfs/movie/kpr03.moflex` | 606,208 | be35c13f2cee55edc1cd75d9309b4ee00cf6d43f35ca6722a97c03708e6208d3 |
+| 4장 예고 | `romfs/movie/kpr04.moflex` | 458,752 | 3bc832e585fc5e76f941f4eeb5ff5212be911a99a591a804e63ed211522dc0fc |
+| 5장 예고 | `romfs/movie/kpr05.moflex` | 634,880 | 34015ab453f99cf5bacec7eeb454bc12f99ba34186b4eb000c7d4c990d752fef |
+| 6장 예고 | `romfs/movie/kpr06.moflex` | 741,376 | 11abc966313f34f978e70b34a73330921e4c43853493ac0058396ddd3853dc36 |
+| 7장 예고 | `romfs/movie/kpr07.moflex` | 737,280 | 94fb25290d47acf3f8a64d759d31366daa350b15333808a8601789c80119aab7 |
+| 8장 예고 | `romfs/movie/kpr08.moflex` | 708,608 | 69a1f2ce13695f18b1df95130aa75edb95c2465850d456befb7d1c60f210c410 |
+| 9장 예고 | `romfs/movie/kpr09.moflex` | 548,864 | fbc0c5c995c04fc755e844cc4227625eacc6e04f9c4b1ce06ffecc3cf6cf6a32 |
+| 10장 예고 | `romfs/movie/kpr10.moflex` | 688,128 | 5f2fbe7ee7df1147e1ead22b81f37be79add657768e6e0164e17c575324626b9 |
+| 11장 예고 | `romfs/movie/kpr11.moflex` | 724,992 | b1d543f1f422e476c14359c4f35c493a8c204d186b761f5d9a0e0152cbc19bc4 |
+| 12장 예고 | `romfs/movie/kpr12.moflex` | 827,392 | 3ca7c6e0f8d23a6642e7a5739494aba8ed23a61667afcbfc0c4f1f095496a342 |
 
 ## 배포 파일
 
 | 파일 | 크기(바이트) | SHA-256 |
 |---|---|---|
-| IEGO_KR_Patch_v1.0.6.4.zip | 46,216,326 | c5add758539573f3465617a57f1798b9f5d5d0b6473ddf98d4fed88c9a1650fe |
-| IEGO_한글패치_v1.0.6.4.exe | 46,383,859 | 8a5b0cc242252502f1a107f8674bf39d09f47889dbb66e7c4064d44b0a941bdd |
-| 설치_안내.txt | 10,944 | d74d04a5975e337b64e208a558df08990526a61eea1d94569750b35a769895c6 |
-| 제3자_라이선스.txt | 2,114 | 45d7cd4112a557c96ce58130ef1204b838ee999e05cb370b63169de73e4e58fd |
-| RELEASE_NOTES.md | 42,417 | 4d6e51fe02bd52d9de3a49a35306cc7e387601eeed290c144d7d61df8d8aa38a |
+| IEGO_한글패치_v1.0.6.5.exe | 51,958,685 | 98c301f483f1b31477c949b739136ce9d657c8d75fe3352409ee9eb00a4878e6 |
+| 설치_안내.txt | 11,644 | beaa08c1b694d2b9a44cf3110e819d454f44c12a9d54df8909937ec4c64c0fa3 |
+| 제3자_라이선스.txt | 2,114 | 5894077b7e501ad833386fa0d66b28c968cc7aa74fe3a5e8868af5943b3f92f2 |
 
-ZIP에는 Windows용 패치 도구(`IEGO_한글패치_v1.0.6.4.exe`), 설치 안내(`설치_안내.txt`), 이 배포문(`RELEASE_NOTES.md`), 패치 도구에 쓰인 프로그램의 라이선스(`제3자_라이선스.txt`)가 들어 있습니다. 내려받은 ZIP과 압축을 푼 파일 네 개는 `SHA256SUMS.txt`로도 확인할 수 있습니다.
+ZIP에는 Windows용 패치 도구(`IEGO_한글패치_v1.0.6.5.exe`), 설치 안내(`설치_안내.txt`), 이 배포문(`RELEASE_NOTES.md`), 패치 도구에 쓰인 프로그램의 라이선스(`제3자_라이선스.txt`)가 들어 있습니다. 이 문서를 담은 `IEGO_KR_Patch_v1.0.6.5.zip`과 이 문서 자체의 크기·SHA-256은 ZIP 밖의 배포문에 실었습니다.
 
 ## 추가 기능
 
