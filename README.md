@@ -1,4 +1,4 @@
-# 이나즈마 일레븐 GO 샤인·다크 3DS 한국어 패치 v1.0.6.3
+# 이나즈마 일레븐 GO 샤인·다크 3DS 한국어 패치 v1.0.6.4
 
 배포일: 2026-12-18\
 대상: 일본판 두 판 — 샤인 CTR-P-AE4J, 다크 CTR-P-AEDJ, 모두 리비전 4231·4268
@@ -42,27 +42,27 @@
 
 | 판 | 리비전 | 파일 | 크기(바이트) | SHA-256 |
 |---|---|---|---|---|
-| 샤인 | 4231 | `IEGO_Shine_KR_v1.0.6.3.cci` | 1,655,706,112 | 57d57e6dd6a9b5430a9581378d185973b46b1b6f18b6c9ad746645687bbf8802 |
-| 다크 | 4231 | `IEGO_Dark_KR_v1.0.6.3.cci` | 1,656,621,056 | fe4df5d9900e48243433fd293bdc0bb09d535ee0bdf9e805da91fbbce3a34039 |
-| 샤인 | 4268 | `IEGO_Shine_KR_v1.0.6.3.3ds` | 1,640,804,352 | e61f30c266297b62131281281f078c01eb2f1971025d95ebfa19a89260dd136f |
-| 다크 | 4268 | `IEGO_Dark_KR_v1.0.6.3.3ds` | 1,641,725,952 | 7634dbf18e05803f3c01771cecb16a140f64eb45672626ea242a66e77ac09080 |
+| 샤인 | 4231 | `IEGO_Shine_KR_v1.0.6.4.cci` | 1,655,706,112 | 8b21b5698725fb16d8537f2558f633d513c7b468685471e0c9fc530c6ddbfb1b |
+| 다크 | 4231 | `IEGO_Dark_KR_v1.0.6.4.cci` | 1,656,621,056 | 1616a8fcc1f16b960dd9a916880883fbed8b50036d02ca4a8acfce325404d7ae |
+| 샤인 | 4268 | `IEGO_Shine_KR_v1.0.6.4.3ds` | 1,640,804,352 | e78bdef46e2deba90b326ca3c5c8699a35e5d132d9c288f4b5451d5ef1313771 |
+| 다크 | 4268 | `IEGO_Dark_KR_v1.0.6.4.3ds` | 1,641,725,952 | b122222fcf794ea3bb3d2a51d7cf9731e3a1b86ca8faac6e501c30abdb9dce23 |
 
 결과 ROM의 SHA-1은 다음과 같습니다.
 
-- `IEGO_Shine_KR_v1.0.6.3.cci`　`6b0d99a742aa1a7da5baea6f16d93567860ac5a2`
-- `IEGO_Dark_KR_v1.0.6.3.cci`　`e9a2ae6d69a02ed8de2143c7d7acee4ec35251af`
-- `IEGO_Shine_KR_v1.0.6.3.3ds`　`7b29f6f8c5ef021b34e953661491afe62f24822e`
-- `IEGO_Dark_KR_v1.0.6.3.3ds`　`925871c8c9ccf193deb62a488c2044dbcfd3868b`
+- `IEGO_Shine_KR_v1.0.6.4.cci`　`c8664e6ffe6c73608bb3dc5b6f0e0c11f24fc78a`
+- `IEGO_Dark_KR_v1.0.6.4.cci`　`af0e06cbb3a231001c64ba19372355930c279360`
+- `IEGO_Shine_KR_v1.0.6.4.3ds`　`f9ce83102f4b68e838b39a644d37718cedb75e83`
+- `IEGO_Dark_KR_v1.0.6.4.3ds`　`de612b7aff98790b345d72d4a819828f9a9fee84`
 
 원본에 들어 있는 전자설명서나 본체 업데이트가 다르면 같은 판·리비전이어도 결과 ROM 전체의 해시가 다를 수 있습니다. 모드로 적용할 때는 아래에서 게임 데이터와 코드 패치의 해시를 확인하세요. Luma3DS와 Azahar/Citra용 폴더에 들어가는 파일은 같습니다.
 
 | 판 | 리비전 | 파일 | 크기(바이트) | SHA-256 |
 |---|---|---|---|---|
-| 샤인 | 4231 | `romfs/ie4_a.fa` | 717,376,608 | c1ef4fbbf56645f7fe98e7eaf0491df9fbf112daeebda77fd110695b13a806be |
-| 다크 | 4231 | `romfs/ie4_a.fa` | 717,366,128 | 7dc54ffe5f9dfa5c3c0e501e445b845146ad00c44c0cbecd7ae70ac18b108166 |
+| 샤인 | 4231 | `romfs/ie4_a.fa` | 717,376,800 | 0f39aea1d8328219434ce7f0ba5c7edce5d793bb902f5bfd9f964726411b04c5 |
+| 다크 | 4231 | `romfs/ie4_a.fa` | 717,366,304 | 78133867fbc273f053425d3560d19082a233dd7eef51e9d9fb97f8451f6f5ef4 |
 | 샤인·다크 공통 | 4231 | `code.ips` | 80,305 | f2847bc8d05b88e0a663a0232a92ec7ff24c99a395a4a89409c7eba159cfddcd |
-| 샤인 | 4268 | `romfs/ie4_a.fa` | 717,376,640 | b4177bd3b820d730f955a553a017c38c327bafd8ffb5e2c0f0dbb329b0ccd6c4 |
-| 다크 | 4268 | `romfs/ie4_a.fa` | 717,366,128 | f177488bfe1161787e9e2af1e0af9850f05ef4647e372db4aedb6c607996046d |
+| 샤인 | 4268 | `romfs/ie4_a.fa` | 717,376,832 | a2cf034a170cd9f01ff133668fa04a87bcca96dd3abe00568ce945bbe553a9c5 |
+| 다크 | 4268 | `romfs/ie4_a.fa` | 717,366,304 | 102a3d03b6bc8f15e2a00dd69b7b53e3ba337ee69d7b830620be70f433bf272f |
 | 샤인·다크 공통 | 4268 | `code.ips` | 80,305 | 34e12a2ff1cde5c1a4b6d16e1619ff32aabd3da67b5f983cf57cbb2d7b79cdd1 |
 
 같은 리비전의 샤인·다크는 같은 `code.ips`를 씁니다. 4231과 4268은 타이틀 ID가 같아도 실행 코드가 다릅니다. 게임을 실행할 원본으로 모드를 만들어 주세요.
@@ -73,17 +73,15 @@
 
 | 파일 | 크기(바이트) | SHA-256 |
 |---|---|---|
-| IEGO_한글패치_v1.0.6.3.exe | 46,385,515 | e2be4b534ee4fb63236a147a0a0900ef06b7b3a5985d6bf456228553e1d34d0f |
-| 설치_안내.txt | 10,673 | 465ac9c169138eb91358b06c497347b26527d61c523b7d55acbaccadf4ce53a7 |
-| 제3자_라이선스.txt | 2,114 | 03576263be324de8c8ace8ae7ebc7d4804a64196e9c2dd102d114c836bd22f42 |
+| IEGO_KR_Patch_v1.0.6.4.zip | 46,216,326 | c5add758539573f3465617a57f1798b9f5d5d0b6473ddf98d4fed88c9a1650fe |
+| IEGO_한글패치_v1.0.6.4.exe | 46,383,859 | 8a5b0cc242252502f1a107f8674bf39d09f47889dbb66e7c4064d44b0a941bdd |
+| 설치_안내.txt | 10,944 | d74d04a5975e337b64e208a558df08990526a61eea1d94569750b35a769895c6 |
+| 제3자_라이선스.txt | 2,114 | 45d7cd4112a557c96ce58130ef1204b838ee999e05cb370b63169de73e4e58fd |
+| RELEASE_NOTES.md | 42,417 | 4d6e51fe02bd52d9de3a49a35306cc7e387601eeed290c144d7d61df8d8aa38a |
 
-ZIP에는 Windows용 패치 도구(`IEGO_한글패치_v1.0.6.3.exe`), 설치 안내(`설치_안내.txt`), 이 배포문(`RELEASE_NOTES.md`), 패치 도구에 쓰인 프로그램의 라이선스(`제3자_라이선스.txt`)가 들어 있습니다. 이 문서를 담은 `IEGO_KR_Patch_v1.0.6.3.zip`과 이 문서 자체의 크기·SHA-256은 ZIP 밖의 배포문에 실었습니다.
+ZIP에는 Windows용 패치 도구(`IEGO_한글패치_v1.0.6.4.exe`), 설치 안내(`설치_안내.txt`), 이 배포문(`RELEASE_NOTES.md`), 패치 도구에 쓰인 프로그램의 라이선스(`제3자_라이선스.txt`)가 들어 있습니다. 내려받은 ZIP과 압축을 푼 파일 네 개는 `SHA256SUMS.txt`로도 확인할 수 있습니다.
 
 ## 추가 기능
-
-### 두 판 공통
-
-- **패스워드를 게임 안에서 알기**　패스워드 20개의 정답을 한국어로 바꿨습니다. 잡지나 행사 등에서 공개하던 패스워드는 입력 화면 위쪽에 정답과 받는 것을 적었습니다.
 
 ### 다운로드와 이나터
 
